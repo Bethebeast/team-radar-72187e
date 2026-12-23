@@ -1,0 +1,13 @@
+{
+  "name": "team-radar",
+  "version": "0.1.0",
+  "description": "A small Node.js web page that shows the latest build status for a handful of projects on one screen.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}
